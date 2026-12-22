@@ -1,0 +1,30 @@
+name: Join Request
+description: Demande pour rejoindre l'organisation NovaLabsClan
+title: "[Join Request]: "
+labels: ["join-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de vouloir rejoindre NovaLabsClan ! Remplis ce formulaire.
+  - type: input
+    id: fullname
+    attributes:
+      label: Nom complet
+      placeholder: "Ex: Hilaire Tchamba"
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: Adresse email
+      placeholder: "ton.email@exemple.com"
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Pourquoi veux-tu rejoindre ?
+      placeholder: "Explique brièvement ta motivation..."
+    validations:
+      required: true
