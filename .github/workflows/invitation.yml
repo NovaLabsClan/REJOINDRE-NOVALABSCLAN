@@ -8,12 +8,12 @@ jobs:
   automate_invite:
     runs-on: ubuntu-latest
     steps:
-      - name: Invite on label
+      - name: Invite user on label
         uses: vj-abigo/invite-on-label@v1.4
         with:
           organization: NovaLabsClan
           label: approuve
           repo-token: ${{ secrets.GITHUB_TOKEN }}
-          comment: 'Bienvenue dans NovaLabsClan ! 🎉 Vérifie ton email pour accepter l''invitation.'
+          comment: "Bienvenue dans NovaLabsClan ! 🎉 Vérifie ton email pour accepter l'invitation."
         env:
           INVITE_TOKEN: ${{ secrets.INVITE_TOKEN }}
