@@ -3,7 +3,7 @@ name: Auto Invite on Label
 on:
   issues:
     types: [labeled]
-
+  workflow_dispatch:
 jobs:
   automate_invite:
     runs-on: ubuntu-latest
