@@ -1,75 +1,129 @@
-# 🤝 Rejoindre NovaLabsClan / Join NovaLabsClan
+<div align="center">
 
-Formulaire officiel pour demander à rejoindre la communauté **NovaLabsClan**.  
-Official application repository to join the **NovaLabsClan** community.
+<!-- BANNIÈRE HAUTE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,25:0077ff,60:00d4ff,100:a855f7&height=200&section=header&text=Rejoindre%20NovaLabsClan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Formulaire%20officiel%20d'adh%C3%A9sion%20%7C%20Official%20Join%20Request&descAlignY=60&descSize=18" width="100%" />
 
----
+# 🌌 Join the Clan / Rejoindre le Clan
 
-## 🇫🇷 Rejoindre la communauté NovaLabsClan
+**Prêt à construire le futur avec nous ?**  
+**Ready to build the future with us?**
 
-Si tu souhaites rejoindre **NovaLabsClan**, merci de soumettre une demande en créant une **Issue** avec le modèle prévu à cet effet.
+<br>
 
-### Comment faire une demande ?
+<a href="https://github.com/NovaLabsClan/REJOINDRE-NOVALABSCLAN/issues/new/choose">
+  <img src="https://img.shields.io/badge/⚡%20Postuler%20/%20Apply%20Now-0077ff?style=for-the-badge&logo=github&logoColor=white" alt="Apply Now" />
+</a>
 
-1. Va sur la page GitHub de **NovaLabsClan** et clique sur l'onglet **Issues** (c'est comme une boîte à messages).
-2. Clique sur le bouton **New Issue**.
-3. Sélectionne le modèle **Join Request**.
-4. Remplis le formulaire :
-   - Ton nom complet
-   - Ton adresse email
-   - Une courte explication de pourquoi tu veux rejoindre
-5. Clique sur **Submit new issue**.
+<br><br>
 
-C'est tout ! L'équipe va lire ta demande et t'envoyer une invitation.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Code+%E2%80%A2+Build+%E2%80%A2+Innovate+%E2%80%A2+Together;%F0%9F%92%BB+Dev+%E2%80%A2+%F0%9F%9B%A1%EF%B8%8F+Cyber+%E2%80%A2+%F0%9F%8C%90+Networks;%F0%9F%9A%80+Rejoins+une+communaut%C3%A9+de+passionn%C3%A9s" alt="Typing SVG" />
 
-> ⚡ **Validation automatique** : Une fois ta demande vérifiée, un administrateur ajoutera le label **`approuve`** sur ton ticket. Une invitation GitHub te sera alors envoyée **automatiquement**.
-
-### 💡 Afficher ton badge NovaLabsClan sur ton profil
-
-Une fois que tu as rejoint l'organisation, si tu veux que les gens voient que tu fais partie de **NovaLabsClan** sur ta page GitHub :
-
-1. Va dans l'onglet **People** de l'organisation.
-2. Trouve ton nom.
-3. Change la visibilité de **Private** à **Public**.
-
-Ton badge apparaîtra alors sur ton profil GitHub pour que tout le monde puisse le voir ! 🎖️
+</div>
 
 ---
 
-## 🇬🇧 Join the NovaLabsClan Community
+## 🧭 Comment nous rejoindre / How to join
 
-If you'd like to join the **NovaLabsClan** Community, please submit a request by creating an issue using the template below.
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-### How to Request to Join
+### 🇫🇷 En français
 
-1. Go to the **Issues** tab.
-2. Click on **New Issue**.
-3. Select the **Join Request** template.
-4. Fill in your full name, email address, and a brief explanation of why you want to join.
-5. Click **Submit new issue**.
+**1.** Va dans l'onglet **Issues**  
+**2.** Clique sur **New Issue**  
+**3.** Choisis le modèle **Join Request**  
+**4.** Remplis :  
+   - 👤 Ton nom complet  
+   - 📧 Ton adresse email  
+   - 💬 Pourquoi tu veux rejoindre  
+**5.** Clique sur **Submit new issue**
 
-We will review your request and send you an invitation!
+Nous examinerons ta demande et t'enverrons une invitation ! 🚀
 
-> ⚡ **Automatic approval** : Once your request is verified, an administrator will add the **`approuve`** label to your issue. A GitHub invitation will then be sent to you **automatically**.
+    </td>
+    <td width="50%" valign="top">
 
-### 💡 Make your membership public
+### 🇬🇧 In English
 
-Once you've joined, if you want the **NovaLabsClan** badge to appear on your GitHub profile:
+**1.** Go to the **Issues** tab  
+**2.** Click on **New Issue**  
+**3.** Select the **Join Request** template  
+**4.** Fill in:  
+   - 👤 Your full name  
+   - 📧 Your email address  
+   - 💬 Why you want to join  
+**5.** Click **Submit new issue**
 
-1. Go to the **People** tab in the organization.
-2. Find your name.
-3. Change the visibility from **Private** to **Public**.
+We will review your request and send you an invitation! 🚀
 
-Your badge will then appear on your GitHub profile for everyone to see! 🎖️
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛡️ Nos domaines / Our Domains
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <h3>💻</h3>
+      <b>Développement</b><br>
+      <sub>Projets web, mobile & outils</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🔐</h3>
+      <b>Cybersécurité</b><br>
+      <sub>Labs, pentesting & sécurité</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🌐</h3>
+      <b>Réseaux & Systèmes</b><br>
+      <sub>Infrastructure & administration</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🤝</h3>
+      <b>Team Spirit</b><br>
+      <sub>Entraide, hackathons & mentorat</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 💡 Afficher ton badge NovaLabsClan / Show your badge
+
+Pour que le badge **NovaLabsClan** apparaisse sur ton profil GitHub :
+
+1. Va dans l'onglet **People** de l'organisation  
+2. Trouve ton pseudo  
+3. Change la visibilité de **Private** ➡️ **Public**
+
+<blockquote>
+🎖️ <b>Ton badge apparaîtra alors sur ton profil GitHub pour tout le monde !</b><br>
+<i>Your badge will then appear on your GitHub profile for everyone to see!</i>
+</blockquote>
 
 ---
 
 <div align="center">
 
-### 🚀 Ready to join?
+### ⚡ Prêt à coder avec nous ? / Ready to build with us?
 
-[![Submit a Join Request](https://img.shields.io/badge/🚀%20Submit%20a%20Join%20Request-0077ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NovaLabsClan/REJOINDRE-NOVALABSCLAN/issues/new/choose)
+<a href="https://github.com/NovaLabsClan/REJOINDRE-NOVALABSCLAN/issues/new/choose">
+  <img src="https://img.shields.io/badge/🤝%20Rejoindre%20NovaLabsClan-6a5acd?style=for-the-badge" />
+</a>
+&nbsp;
+<a href="https://github.com/NovaLabsClan">
+  <img src="https://img.shields.io/badge/🏢%20NovaLabsClan-0077ff?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-**Code • Build • Innovate • Together** ⚡
+<br><br>
+
+<b>Code • Build • Innovate • Together</b> ⚡
 
 </div>
+
+<!-- BANNIÈRE BASSE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:00d4ff,100:0f172a&height=130&section=footer" width="100%" />
