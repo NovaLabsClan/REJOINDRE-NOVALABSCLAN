@@ -5,7 +5,7 @@ Official application repository to join the **NovaLabsClan** community.
 
 ---
 
-## 🇫🇷 Comment faire une demande
+##  Comment faire une demande
 
 Si tu souhaites rejoindre **NovaLabsClan**, suis ces étapes :
 
@@ -31,7 +31,7 @@ Pour que le badge **NovaLabsClan** apparaisse sur ton profil GitHub :
 
 ---
 
-## 🇬🇧 How to apply
+## How to apply
 
 If you want to join **NovaLabsClan**, follow these steps:
 
