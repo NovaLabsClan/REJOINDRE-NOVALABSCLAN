@@ -28,7 +28,7 @@
   <tr>
     <td width="50%" valign="top">
 
-### 🇫🇷 En français
+### FR
 
 **1.** Va dans l'onglet **Issues**  
 **2.** Clique sur **New Issue**  
@@ -41,10 +41,8 @@
 
 Nous examinerons ta demande et t'enverrons une invitation ! 🚀
 
-    </td>
-    <td width="50%" valign="top">
-
-### 🇬🇧 In English
+    
+### EN
 
 **1.** Go to the **Issues** tab  
 **2.** Click on **New Issue**  
@@ -57,40 +55,9 @@ Nous examinerons ta demande et t'enverrons une invitation ! 🚀
 
 We will review your request and send you an invitation! 🚀
 
-    </td>
-  </tr>
-</table>
-
+  
 ---
 
-## 🛡️ Nos domaines / Our Domains
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <h3>💻</h3>
-      <b>Développement</b><br>
-      <sub>Projets web, mobile & outils</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🔐</h3>
-      <b>Cybersécurité</b><br>
-      <sub>Labs, pentesting & sécurité</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🌐</h3>
-      <b>Réseaux & Systèmes</b><br>
-      <sub>Infrastructure & administration</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🤝</h3>
-      <b>Team Spirit</b><br>
-      <sub>Entraide, hackathons & mentorat</sub>
-    </td>
-  </tr>
-</table>
-
----
 
 ## 💡 Afficher ton badge NovaLabsClan / Show your badge
 
