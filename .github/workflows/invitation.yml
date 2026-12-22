@@ -3,12 +3,16 @@ name: Auto Invite on Label
 on:
   issues:
     types: [labeled]
-  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
 jobs:
   automate_invite:
     runs-on: ubuntu-latest
     steps:
-      - name: Invite user on label
+      - name: Invite on label
         uses: vj-abigo/invite-on-label@v1.4
         with:
           organization: NovaLabsClan
