@@ -1,23 +1,23 @@
-name: Auto Label on Issue Open
+name: Auto Invite on Label
 
 on:
   issues:
-    types: [opened]
+    types: [labeled]
 
 permissions:
   issues: write
+  contents: read
 
 jobs:
-  add-label:
+  automate_invite:
     runs-on: ubuntu-latest
     steps:
-      - name: Add approuve label
-        uses: actions/github-script@v7
+      - name: Invite on label
+        uses: vj-abigo/invite-on-label@v1.4
         with:
-          script: |
-            await github.rest.issues.addLabels({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              issue_number: context.issue.number,
-              labels: ['approuve']
-            });
+          organization: NovaLabsClan
+          label: approuve
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          comment: "Bienvenue dans NovaLabsClan ! 🎉 Vérifie ton email pour accepter l'invitation."
+        env:
+          INVITE_TOKEN: ${{ secrets.INVITE_TOKEN }}
